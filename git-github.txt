@@ -32,5 +32,10 @@ git status ( used to check the status of files present in folder)
 
 git add .( it add all the rest files which present in editor but not in github)
 git status
-git commit m "Commit Message"
+git commit -m "Commit Message"
 git push
+
+to create new seperate branch : git checkout -b "Branch_Name"
+
+Switch the branch:
+git checkout "branchNameWhichNeedsToBeOpened"
