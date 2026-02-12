@@ -39,3 +39,6 @@ to create new seperate branch : git checkout -b "Branch_Name"
 
 Switch the branch:
 git checkout "branchNameWhichNeedsToBeOpened"
+
+to clone the github:
+git clone "git-url-present it git-respo""
