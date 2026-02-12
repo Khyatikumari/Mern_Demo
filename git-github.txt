@@ -1,0 +1,36 @@
+Git >> Version Control
+
+    v1
+    v2
+    v3
+new v4
+
+>> It is distributed (on cloud)
+>> collaboration
+>> tracking changes
+>> recovery
+
+https://git-scm.com/downloads/
+
+Github
+BigBasket
+GitLabs
+GitPod
+
+>> For the first time need to configure github in our system
+git config --global user.name "Khyatikumari"
+git config --global user.email "khyatikash1604@gmail.com"
+
+git config --global color.ui auto
+
+Mandatory Commands:
+>>git init
+>> git remote add origin https://github.com/Khyatikumari/Mern_Demo.git
+
+git pull origin main (because here we have a main branch)
+git status ( used to check the status of files present in folder)
+
+git add .( it add all the rest files which present in editor but not in github)
+git status
+git commit m "Commit Message"
+git push

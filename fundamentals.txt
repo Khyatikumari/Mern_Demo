@@ -1,0 +1,87 @@
+MEAN STACK:
+    M: MongoDB (DataBase)
+    E: ExpressJS (Backend)
+    A: Angular (Frontend)
+    N: NodeJS (Backend)
+
+The Three Pillars:
+    1. HTML (Hyper Text Markup Language)
+    2. CSS (Cascading style sheets)
+    3. JS( JavaScript)
+
+Other Stacks:
+    >> MEAN. MERN, Java Full STACK
+
+Web Dev
+    >> Building/Developers Team
+    >> Testing Team( Manual Testers/Automated Testers)
+    >> Hosting Team(DevOps Team)
+    >> Maintanance Team/Support Team
+
+SDLC (Software Developement Life Cycle):
+    >> Waterfall Model
+    >> Agile Model
+    >> Spiral Model
+    >> Iterative Model
+    >> Incremental Model
+    >> V Shaped Model
+    >> RAD (Rapid Application Development) Model
+
+URL ( Uniform Resource Locator)
+    https://www.instagram.com/
+    https://education.khyatiAcademy.edu/fullstack
+
+    https: -> It is a protocol
+    khyatiAcademy -> This is a Server/Domain name
+    education -> It is a Sub Domain
+    .edu -> TLD(Top Level Domain)
+    fullstack -> Path/Location in which we are currently in 
+
+Protocol:
+    >> Set of rules/instructions
+        http  : Hyper Text Transfer Protocol
+        https : Hyper Text Transfer Protocol Secure
+        tcp   : Transmission Control Protocol
+        udp   : User Datagram Protocol
+        smtp  : Simple Mail Transfer Protocol
+        ftp   : fILE Transfer Protocol
+        ip    : Internet Protocol (IPV4 & IPV6)
+
+                >> Client/web page -----------(uName & uPassward)--------------> Instagram Server
+                to make https is secure we use SSL(Secure Socket Layer) Certification
+
+Server/Domain Name:
+      >> unique Identifier
+         ex: google, amazon
+
+
+Sub-Domain Name: 
+    >> It is a part of main domain name
+    >> It is used to organize and navigate to different sections of a website
+    >> It is used to create separate websites or services under the same domain name
+    >> ex: gmeet
+           gmap
+           gmail
+           gphotos
+           gchrome
+
+           amazon shopping
+           amazon services(aws)
+
+TLP (Top Level Domain):
+    amazon.in (India)
+    amazon.com (Commercial)
+    amazon.edu (education)
+    amazon.org (Organization)
+    amazon.uk (United-Kingdom)
+
+Offline Editors:
+     >> Notepad
+     >> Notepad++
+     >> sublime
+     >> open brackets
+     >> vs code
+
+Online Editors:
+     >> CodeSpace
+     >> CodeSandbox
